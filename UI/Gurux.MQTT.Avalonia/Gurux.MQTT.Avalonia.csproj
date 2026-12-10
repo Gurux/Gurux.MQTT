@@ -15,7 +15,7 @@
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="Avalonia" Version="12.1.6" />
+        <PackageReference Include="Avalonia" Version="12.2.1" />
         <ProjectReference Include="../../Development/Gurux.MQTT.csproj" />
         <None Include="README.md" Pack="true" PackagePath="/" />
         <None Include="../../Development/gurux_mqtt.png" Pack="true" PackagePath="/" />
@@ -33,6 +33,6 @@
         <EmbeddedResource Remove="Tests/**;tests/**" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Gurux.Common" Version="$(GuruxCommonVersion)" />
+        <PackageReference Include="Gurux.Common" Version="9.0.2612.1001" />
     </ItemGroup>
 </Project>

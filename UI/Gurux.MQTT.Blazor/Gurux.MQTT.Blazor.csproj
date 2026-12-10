@@ -17,7 +17,7 @@
     <ItemGroup>
         <Compile Remove="Tests/**/*.cs" />
         <None Include="README.md" Pack="true" PackagePath="/" />
-        <PackageReference Include="Gurux.UI.Components" Version="4.0.2611.1801" />
+        <PackageReference Include="Gurux.UI.Components" Version="4.0.2612.902" />
         <ProjectReference Include="../../Development/Gurux.MQTT.csproj" />
     </ItemGroup>
     <PropertyGroup>
@@ -34,6 +34,6 @@
         <EmbeddedResource Remove="Tests/**;tests/**" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Gurux.Common" Version="$(GuruxCommonVersion)" />
+        <PackageReference Include="Gurux.Common" Version="9.0.2612.1001" />
     </ItemGroup>
 </Project>
